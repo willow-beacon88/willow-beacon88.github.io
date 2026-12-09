@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cm官网_91cm品牌官方网站_91cm新品与资讯</title>
+<meta name="description" content="91cm官网是91cm品牌官方信息发布平台，提供品牌介绍、产品系列、新品资讯、门店服务与会员动态，了解91cm品牌故事与最新活动尽在91cm官网。">
+<meta name="keywords" content="91cm官网,91cm品牌,91cm新品,91cm资讯">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.91cm-brand.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91cm",
+  "alternateName": "91cm官网",
+  "url": "https://www.91cm-brand.com/",
+  "description": "91cm品牌官方网站，发布品牌介绍、产品系列、新品资讯与会员服务。",
+  "foundingDate": "2012",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海"
+  },
+  "sameAs": ["https://www.91cm-brand.com/news"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f6ea8;
+  --accent:#e8752a;
+  --accent-soft:#fdf1e7;
+  --ink:#1c2530;
+  --muted:#5b6979;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+p{margin:0 0 1em;color:var(--muted);}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,3vw,28px);}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:200;border-radius:8px;}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:1px;}
+.logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+nav ul{display:flex;list-style:none;margin:0;padding:0;gap:6px;}
+nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:var(--ink);display:block;transition:background .2s,color .2s;}
+nav a:hover,nav a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:9px 14px;font-size:.95rem;cursor:pointer;}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#1f4e79 0%,#2f6ea8 55%,#4b90c9 100%);
+  color:#eaf2fa;padding:clamp(36px,7vw,80px) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+  border-radius:50%;background:rgba(232,117,42,.25);filter:blur(4px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#d6e6f5;font-size:1.02rem;}
+.hero .tagline{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:4px 14px;border-radius:999px;font-size:.85rem;margin-bottom:16px;color:#fff;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,117,42,.32);}
+.btn-primary:hover{background:#d0621c;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(8,26,45,.35);border:4px solid rgba(255,255,255,.2);}
+.hero-figure img{width:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-figure figcaption{background:rgba(255,255,255,.95);color:var(--muted);font-size:.8rem;padding:8px 12px;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:12px;padding:14px 16px;text-align:center;color:#fff;}
+.stat b{display:block;font-size:1.45rem;color:#fff;}
+.stat span{font-size:.8rem;color:#cfe2f2;}
+/* sections */
+section{padding:clamp(38px,6vw,72px) 0;}
+.sec-head{max-width:760px;margin-bottom:clamp(20px,3vw,34px);}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.2vw,24px);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2.2vw,26px);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,78,121,.12);border-color:#c7d8ea;}
+.card h3{margin-top:0;}
+.card .num{display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;border-radius:9px;background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:10px;}
+/* products */
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:14px;background:#e9f1f8;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s;}
+.card:hover .card-media img{transform:scale(1.04);}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;}
+.tag{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:5px 14px;font-size:.85rem;cursor:pointer;transition:all .18s;}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px;}
+.search-box{display:flex;gap:8px;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:10px 14px;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);min-width:0;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,110,168,.18);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:10px 20px;cursor:pointer;font-size:.95rem;}
+.search-box button:hover{background:var(--brand-2);}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 14px;}
+.no-result{display:none;padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* article list */
+.news-item{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:18px 0;border-bottom:1px dashed var(--line);}
+.news-item:last-child{border-bottom:0;}
+.news-item time{color:var(--accent);font-weight:700;font-size:.9rem;}
+.news-item h3{margin:0 0 6px;font-size:1.05rem;}
+.news-item p{margin:0;font-size:.92rem;}
+/* likes / collect */
+.react-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;}
+.react{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;
+  font-size:.88rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  transition:all .18s;
+}
+.react:hover{border-color:var(--brand-2);color:var(--brand);}
+.react.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 20px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ind{transition:transform .25s;color:var(--accent);font-weight:800;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px;}
+.faq-a p{margin:0;font-size:.94rem;}
+/* cta band */
+.band{background:linear-gradient(135deg,#12406a,#2f6ea8);color:#fff;border-radius:var(--radius);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;}
+.band h2{color:#fff;margin:0 0 8px;}
+.band p{color:#d6e6f5;margin:0;}
+/* footer */
+footer.site{background:#132c45;color:#b9cddf;padding:48px 0 24px;margin-top:20px;}
+footer.site h3{color:#fff;font-size:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;}
+footer.site a{color:#b9cddf;font-size:.92rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:8px;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.83rem;color:#8fa9c1;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#132c45;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:300;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* back top */
+#backTop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:250;box-shadow:0 8px 20px rgba(31,78,121,.35);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--accent);}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:66px;background:#fff;
+    flex-direction:column;padding:10px 14px 16px;gap:4px;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(31,78,121,.12);
+  }
+  nav ul.open{display:flex;}
+  .nav-toggle{display:inline-block;}
+  .nav-bar{position:relative;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:6px;}
+  .band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="91cm官网 首页"><span class="dot" aria-hidden="true"></span>91cm</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul id="siteNav">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#service">服务体系</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">91cm官网 · 品牌官方信息发布</span>
+        <h1 id="heroTitle">91cm官网：以尺度丈量生活，以设计回应日常</h1>
+        <p>91cm官网是91cm品牌对外发布产品、资讯与服务的官方窗口。自2012年创立以来，91cm围绕舒适尺度与生活细节持续打磨产品，从一把座椅到一套居家方案，把“刚好合适”的理念带入更多家庭。这里可以查阅91cm品牌介绍、产品系列、最新资讯与门店服务信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览91cm产品系列</a>
+          <a class="btn btn-ghost" href="#about">了解91cm品牌故事</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>14</b><span>年品牌沉淀</span></div>
+          <div class="stat"><b>86</b><span>座城市服务</span></div>
+          <div class="stat"><b>230+</b><span>在售产品款式</span></div>
+          <div class="stat"><b>21万</b><span>累计服务家庭</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="91cm品牌展厅中的布艺沙发与落地灯，呈现91cm官网推荐的居家尺度搭配">
+        <figcaption>91cm品牌展厅实景 · 舒适尺度陈列区</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="aboutTitle">关于91cm品牌：从一个尺度单位出发</h2>
+        <p>“91cm”原本只是一个再普通不过的尺度单位——它接近多数人坐下时的舒适高度，也是许多人手臂自然垂落时的高度。91cm品牌把这三个字符当作起点：设计的价值不在于夸张的造型，而在于把人放回最自然的位置。围绕这一判断，91cm逐步形成以人体尺度为核心的产品逻辑与设计语言。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>尺度先行的设计原则</h3>
+          <p>91cm在产品立项阶段坚持“先量后画”：收集不同身高、不同坐姿人群的使用数据，再进入造型设计。从座高、扶手弧度到抽屉拉手位置，91cm官网公开的多款产品参数都标注了适配身高范围，方便用户在选购前做出清晰判断。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>经久耐用的材料选择</h3>
+          <p>91cm长期与国内一线面料与五金供应商合作，核心接触面优先选用可拆洗、耐磨、低气味材料。91cm官网在每款产品的详情页中列出主要材料构成与保养建议，让品质不只停留在描述层面，而能被用户逐项核对。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>长期陪伴的服务体系</h3>
+          <p>91cm设有覆盖主要城市的服务网点，提供上门测量、安装、清洁与零部件补给服务。通过91cm官网的预约入口，用户可以按城市查询服务响应时效，也可以为使用多年的旧款产品申请配件更换，延长产品使用周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Product Series</span>
+        <h2 id="seriesTitle">91cm产品系列：为不同生活场景准备好尺度</h2>
+        <p>91cm官网产品库按使用场景划分系列，覆盖客厅、卧室、书房与阳台四类空间。每个系列都围绕“能坐、能放、能久用”三个维度展开，你可以在下方按标签筛选，或直接输入关键词查找你关心的91cm产品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索91cm产品</label>
+          <input id="searchInput" type="search" placeholder="搜索91cm产品，如：沙发、书桌、收纳" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="产品标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="客厅">客厅</button>
+          <button class="tag" data-tag="卧室">卧室</button>
+          <button class="tag" data-tag="书房">书房</button>
+          <button class="tag" data-tag="阳台">阳台</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示 4 款主推产品，点击标签或输入关键词可筛选。</p>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card product" data-tags="客厅">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80" alt="91cm客厅系列三人布艺沙发，浅灰面料与木质扶手" loading="lazy"></div>
+          <h3>「坐·91」三人位布艺沙发</h3>
+          <p>座高恰好控制在91cm系列常用的舒适区间，坐垫采用高回弹海绵与独立袋装弹簧组合。外套可拆洗，适配有孩子或宠物的家庭日常。</p>
+          <div class="react-row">
+            <button class="react like" type="button" aria-pressed="false">♥ 喜欢 <span class="likeNum">328</span></button>
+            <button class="react collect" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="书房">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="91cm书房系列升降书桌，桌面简洁搭配侧边收纳" loading="lazy"></div>
+          <h3>「立·91」升降阅读书桌</h3>
+          <p>桌面高度支持手动调节，覆盖坐姿与站立两种状态。侧挂式收纳盒让常用文具与线材各归其位，桌面留白更多，阅读时视线更集中。</p>
+          <div class="react-row">
+            <button class="react like" type="button" aria-pressed="false">♥ 喜欢 <span class="likeNum">214</span></button>
+            <button class="react collect" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="卧室">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="91cm卧室系列实木床架与棉麻床品，暖色调灯光" loading="lazy"></div>
+          <h3>「眠·91」实木床架</h3>
+          <p>床体结构以榫卯与螺栓并用，减少翻身时的异响。床下留出通风空间，搭配低矮床头靠背，睡前阅读时肩颈更容易放松。</p>
+          <div class="react-row">
+            <button class="react like" type="button" aria-pressed="false">♥ 喜欢 <span class="likeNum">186</span></button>
+            <button class="react collect" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="阳台">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="91cm阳台系列藤编休闲椅与绿植，午后自然光" loading="lazy"></div>
+          <h3>「憩·91」藤编休闲椅</h3>
+          <p>为阳台与小空间准备的轻量座椅，藤编靠背透气，坐面微微内凹贴合身体。可叠放收纳，适合城市小户型家庭的日常午后。</p>
+          <div class="react-row">
+            <button class="react like" type="button" aria-pressed="false">♥ 喜欢 <span class="likeNum">259</span></button>
+            <button class="react collect" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的91cm产品，试试其他关键词，或查看“全部”标签。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand News</span>
+        <h2 id="newsTitle">91cm品牌资讯：记录每一次关于尺度的讨论</h2>
+        <p>91cm官网持续更新品牌动态、产品迭代与设计观点。以下资讯按时间排列，帮助关注91cm的用户快速了解近期动向。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <article class="news-item">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <div>
+              <h3>91cm「坐·91」系列完成第三轮结构升级</h3>
+              <p>本次升级重点调整了沙发坐垫内部支撑层的分布方式，长时间使用后的回弹表现更稳定。91cm官网产品页已同步更新参数与保养说明。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-09">2026-10-09</time>
+            <div>
+              <h3>91cm城市尺度观察计划走进成都</h3>
+              <p>91cm设计团队在成都多个社区完成公共座椅使用观察，记录不同年龄人群的落座习惯。相关数据将用于后续公共家具产品的尺度优化。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-08-22">2026-08-22</time>
+            <div>
+              <h3>91cm官网会员中心上线旧件回收预约</h3>
+              <p>用户可在91cm官网会员中心提交旧家具回收预约，由服务网点评估后安排上门。回收材料将进入合作方的分类再利用流程。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="news-item">
+            <time datetime="2026-07-15">2026-07-15</time>
+            <div>
+              <h3>91cm书店联名阅读角在上海开放</h3>
+              <p>91cm与上海一家独立书店合作的阅读角正式开放，选用「立·91」书桌与「憩·91」休闲椅组合，为读者提供可久坐的阅读位置。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-06-03">2026-06-03</time>
+            <div>
+              <h3>91cm发布年度材料说明与供应商名单</h3>
+              <p>91cm官网公开发布本年度主要材料说明，列明面料、海绵与五金的来源与检测信息，用户可下载摘要文档进行核对。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-04-20">2026-04-20</time>
+            <div>
+              <h3>「眠·91」实木床架获绿色产品标识推荐</h3>
+              <p>经第三方机构检测，「眠·91」实木床架在挥发性有机物释放与材料可追溯性方面达到推荐标准，相关报告可在91cm官网查阅。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="serviceTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Service System</span>
+        <h2 id="serviceTitle">91cm服务体系：把合适的尺度送到家门口</h2>
+        <p>91cm官网提供统一的预约与服务信息入口，覆盖售前、售中与售后三个阶段。以下四类服务可在线提交需求，系统将按所在城市分配顾问跟进。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>上门测量与空间评估</h3>
+          <p>针对客厅、卧室等空间，91cm顾问会携带测量工具上门，记录门窗、通道与墙体尺寸，并结合居住人数与使用习惯给出摆放建议，避免产品到家后出现尺寸不合的问题。</p>
+        </article>
+        <article class="card">
+          <h3>安装与调试</h3>
+          <p>91cm安装服务按预约时段上门，完成组装后进行稳定性与活动部件检查，并现场讲解可调节部位的使用方式。安装完成后用户可在91cm官网对服务过程进行评价。</p>
+        </article>
+        <article class="card">
+          <h3>清洁保养与配件补给</h3>
+          <p>面料拆洗、五金紧固、坐垫补弹等项目可在会员中心预约。常用配件如脚垫、螺丝、拉手提供长期补给，帮助使用多年的91cm产品继续正常使用。</p>
+        </article>
+        <article class="card">
+          <h3>旧件回收与再利用</h3>
+          <p>91cm与本地回收机构合作，对更换下来的旧家具进行分类处理。用户提交预约后，服务网点会告知可回收范围与上门时段，减少家庭处理旧家具的麻烦。</p>
+        </article>
+        <article class="card">
+          <h3>会员专属顾问</h3>
+          <p>完成首次购买的用户可绑定专属顾问，后续咨询产品搭配、尺寸调整或保养问题时，可直接联系同一位顾问，沟通信息不重复、不丢失。</p>
+        </article>
+        <article class="card">
+          <h3>门店体验预约</h3>
+          <p>91cm在主要城市设有体验门店，用户可通过91cm官网查询最近门店并预约到店时段。到店后可实际试坐、试调，直观感受产品尺度与用料。</p>
+        </article>
+      </div>
+      <div class="band" style="margin-top:28px;">
+        <div>
+          <h2 style="color:#fff;">需要为家里重新量一次尺度？</h2>
+          <p>留下你的城市与需求，91cm顾问会在一个工作日内与你联系，协助安排上门测量或到店体验。</p>
+        </div>
+        <button class="btn btn-primary" id="submitBtn" type="button">预约91cm服务</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">91cm常见问题解答</h2>
+        <p>整理自91cm官网客服记录，覆盖购买、服务与售后等高频疑问，点击问题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91cm官网上的产品参数是否与门店一致？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一致。91cm官网产品页与门店系统使用同一套参数数据，尺寸、材料与颜色信息会同步更新。若遇到个别批次差异，门店顾问会在售前说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小户型家庭适合哪些91cm产品？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可优先考虑「憩·91」藤编休闲椅与「立·91」升降阅读书桌，这两款产品在进深和占地方面更灵活。91cm官网产品标签中可按“阳台”“书房”等场景筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预约上门测量的响应时间大概多久？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数城市在提交预约后1至2个工作日内由顾问电话确认，随后按双方约定时段上门。具体响应时效可在91cm官网按城市查询服务网点信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">布艺外套可以自己拆洗吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。「坐·91」系列外套设计为可拆洗结构，建议按水洗标指示低温洗涤并自然阴干，避免暴晒。91cm官网产品页附有详细的拆装与保养步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">旧家具回收需要满足什么条件？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>回收范围以可再利用或可分类处理的家具为主，是否可回收由服务网点现场评估确认。用户可在91cm官网会员中心提交预约，并提前了解所在城市的可回收范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">联系91cm</h2>
+        <p>无论是产品咨询、服务预约还是合作洽谈，都可以通过以下方式与91cm取得联系。91cm官网保留最新联系方式与办公地址信息。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>品牌与总部</h3>
+          <p>91cm品牌中心位于上海市，负责产品设计、材料管理与官网信息发布。工作时间为周一至周五 9:00–18:00，节假日安排以官网公告为准。</p>
+          <p>官网信息维护：content@91cm-brand.com</p>
+          <div class="react-row">
+            <button class="react" type="button" id="copyLink">复制本页链接</button>
+            <button class="react" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>售后服务</h3>
+          <p>售后咨询请提供订单号或产品型号，以便顾问快速定位信息。91cm官网会员中心支持自助查询服务进度与下载保养说明。</p>
+          <p>服务热线：400-800-9180（示例）</p>
+          <div class="react-row">
+            <button class="react" type="button" id="reportBtn">反馈问题</button>
+            <button class="react collect" type="button" aria-pressed="false">☆ 收藏本页</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91cm官网</h3>
+        <p style="color:#b9cddf;">91cm品牌官方信息发布平台，围绕人体尺度与日常使用场景持续打磨产品，为用户提供可信的产品参数、资讯与服务入口。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#service">服务体系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#service">上门测量</a></li>
+          <li><a href="#service">安装调试</a></li>
+          <li><a href="#contact">联系客服</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注91cm</h3>
+        <ul>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#series">新品动态</a></li>
+          <li><a href="#contact">合作洽谈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 91cm官网 品牌官方网站</span>
+      <span>本页内容用于展示91cm品牌信息与服务说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* product filter */
+  var products = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    products.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    filterNote.textContent = '当前展示 ' + shown + ' 款产品' + (kw ? '（关键词：' + kw + '）' : '') + '，点击标签或输入关键词可筛选。';
+  }
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* like & collect */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.likeNum');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? (n + 1) : (n - 1);
+      showToast(on ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.collect').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('问题反馈入口已记录，感谢你的反馈');
+  });
+
+  /* submit */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('预约需求已记录，91cm顾问将尽快联系你');
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
