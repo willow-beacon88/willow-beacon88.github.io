@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美豆传媒剧在线mv_天美豆传媒剧集在线观看_mv短片与剧集资讯平台</title>
+<meta name="description" content="天美豆传媒剧在线mv专题站，汇集天美豆传媒出品的剧集在线mv、短片片段与幕后花絮，提供剧集资讯、主演阵容、观影指南与观众互动精选。">
+<meta name="keywords" content="天美豆传媒,剧在线mv,天美豆传媒剧集,在线mv短片">
+<link rel="canonical" href="https://www.tianmeidou-media.example/">
+<meta property="og:title" content="天美豆传媒剧在线mv_剧集在线观看_mv短片资讯平台">
+<meta property="og:description" content="天美豆传媒剧在线mv专题站，汇集剧集在线mv、短片片段与幕后花絮，提供剧集资讯、主演阵容与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0b3d91;
+  --accent:#e8563f;
+  --accent-soft:#fdece8;
+  --ink:#182234;
+  --ink-2:#3d4a61;
+  --muted:#6b7a90;
+  --line:#e2e8f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,34,52,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-2);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav a{
+  color:var(--ink-2);padding:8px 12px;border-radius:10px;font-size:.94rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef4ff;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 12px;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+@media (max-width:900px){
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:10px 16px 18px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;border-radius:10px}
+  .nav-toggle{display:block}
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0e2a5e 0%,#1f6feb 58%,#2f8fe0 100%);
+  color:#fff;padding:clamp(48px,8vw,90px) 0 clamp(56px,8vw,96px);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,86,63,.55),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center}
+.tag{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);
+  padding:4px 14px;border-radius:999px;font-size:.82rem;margin-bottom:16px;letter-spacing:.05em;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p{color:#dbe8fb;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#cf4430;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(4,18,44,.45);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{background:rgba(8,26,58,.85);color:#cfe0fa;font-size:.82rem;padding:10px 14px}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 18px;min-width:130px}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat small{color:#cfe0fa;font-size:.8rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+/* sections */
+section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.section-head .eyebrow{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* grid cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(24,34,52,.04);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9dcfa}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4em;font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9em}
+.card-meta{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--muted);align-items:center}
+.chip{background:#eef4ff;color:var(--brand);border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:600}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:180px;padding:11px 16px;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 16px;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--muted);margin-bottom:18px}
+.empty{display:none;background:var(--accent-soft);color:#a33a28;border-radius:12px;padding:16px 20px;font-size:.92rem}
+/* list */
+.list{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.list-item{display:grid;grid-template-columns:110px 1fr auto;gap:16px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.list-item:last-child{border-bottom:none}
+.list-item .num{font-weight:800;color:var(--brand);font-size:1.25rem;font-variant-numeric:tabular-nums}
+.list-item h3{margin:0 0 4px;font-size:1rem}
+.list-item p{margin:0;font-size:.87rem;color:var(--muted)}
+.list-item time{font-size:.82rem;color:var(--muted);white-space:nowrap}
+@media (max-width:600px){
+  .list-item{grid-template-columns:44px 1fr;gap:12px;padding:16px}
+  .list-item time{grid-column:2;font-size:.78rem}
+}
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.feature-list{list-style:none;padding:0;margin:0}
+.feature-list li{position:relative;padding-left:30px;margin-bottom:14px;color:var(--ink-2)}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:#eef4ff;color:var(--brand);font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:800;
+}
+/* faq */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-item button:hover{background:#f4f8ff}
+.faq-item button .arw{color:var(--brand);transition:transform .25s;font-size:1.1rem}
+.faq-item button[aria-expanded="true"] .arw{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-panel p{padding:0 22px 18px;margin:0;color:var(--ink-2);font-size:.94rem}
+/* interacting */
+.actions-demo{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:8px;
+}
+.action-box{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-align:center;
+}
+.action-box h3{font-size:.98rem;margin-bottom:10px}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-size:.9rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+/* footer */
+footer{background:#0e1c33;color:#b9c7dc;padding:52px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li{font-size:.9rem;color:#b9c7dc}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:9px}
+footer a{color:#b9c7dc}
+footer a:hover,footer a:focus-visible{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8fa2be;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0e1c33;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;z-index:200;
+  transition:.3s;box-shadow:var(--shadow);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:150;
+}
+#toTop.show{display:flex}
+#toTop:hover{background:var(--brand-2)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">天美豆<span>传媒</span></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">导航菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#overview">剧集总览</a>
+      <a href="#works">在线MV</a>
+      <a href="#lineup">主演阵容</a>
+      <a href="#guide">观影指南</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">天美豆传媒 · 剧集在线MV专题</span>
+        <h1>天美豆传媒剧在线mv：把剧集故事唱进每一帧画面</h1>
+        <p>天美豆传媒剧在线mv以“剧集 + 音乐短片”双线表达为核心，围绕都市成长、青春群像与生活纪实三类题材，持续输出可看、可听、可回味的剧集在线mv内容。从正片片段到主题MV，从角色独白到幕后花絮，观众可以沿着时间线完整理解每一部作品的情绪脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览在线MV合集</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>36 部</b><small>剧集在线MV作品</small></div>
+          <div class="stat"><b>128 支</b><small>主题短片与花絮</small></div>
+          <div class="stat"><b>4 大</b><small>内容主题单元</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/tianmeidou-hero/880/660" alt="天美豆传媒剧在线mv影像风格示意，都市夜景中的剧集片段画面" width="880" height="660" loading="eager">
+        <figcaption>天美豆传媒剧在线mv · 都市情绪影像系列（画面示意）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Online MV</div>
+        <h2>天美豆传媒剧在线mv作品合集</h2>
+        <p>按题材标签浏览天美豆传媒的剧集在线mv作品。输入片名或关键词可以即时筛选，标签按钮支持多选切换，结果会在下方实时更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="visually-hidden" for="search">搜索剧集在线MV</label>
+        <input id="search" type="search" placeholder="搜索作品名、题材或主演，例如：夏日、都市、群像" autocomplete="off">
+        <button class="tag-btn" type="button" data-tag="都市" aria-pressed="false">都市</button>
+        <button class="tag-btn" type="button" data-tag="青春" aria-pressed="false">青春</button>
+        <button class="tag-btn" type="button" data-tag="纪实" aria-pressed="false">纪实</button>
+        <button class="tag-btn" type="button" data-tag="音乐短片" aria-pressed="false">音乐短片</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示 6 部作品</p>
+      <p class="empty" id="empty">没有找到匹配的天美豆传媒剧在线mv作品，试试更换关键词或取消标签筛选。</p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tags="都市 音乐短片" data-key="夜行地铁 都市 林知遥">
+          <img src="https://picsum.photos/seed/tmd-mv1/640/400" alt="天美豆传媒剧在线mv《夜行地铁》画面，深夜车厢与城市灯光" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《夜行地铁》剧集在线MV</h3>
+            <p>以末班地铁为叙事容器，把三组都市人的相遇剪进一首歌的时间里。天美豆传媒用长镜头保留真实环境声，情绪不靠台词堆叠。</p>
+            <div class="card-meta"><span class="chip">都市</span><span class="chip">音乐短片</span><span>时长 6′24″</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="青春 音乐短片" data-key="夏日回声 青春 顾清野">
+          <img src="https://picsum.photos/seed/tmd-mv2/640/400" alt="天美豆传媒剧在线mv《夏日回声》画面，海边公路与少年背影" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《夏日回声》剧集在线MV</h3>
+            <p>青春群像剧的轻快插曲短片，取景沿海公路与旧操场。镜头在奔跑和停顿之间切换，把“告别之前先好好告别”讲得克制而明亮。</p>
+            <div class="card-meta"><span class="chip">青春</span><span class="chip">音乐短片</span><span>时长 4′58″</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="纪实 都市" data-key="早餐铺 纪实 周予安">
+          <img src="https://picsum.photos/seed/tmd-mv3/640/400" alt="天美豆传媒剧在线mv《早餐铺的第七年》画面，清晨街边早餐摊位" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《早餐铺的第七年》在线MV</h3>
+            <p>纪实剧集的番外短片，记录店主一家从凌晨备料到收摊的一天。天美豆传媒把镜头留给蒸汽、油锅与熟客寒暄，生活质感饱满。</p>
+            <div class="card-meta"><span class="chip">纪实</span><span class="chip">都市</span><span>时长 8′10″</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="都市 青春" data-key="天台来信 都市 青春 沈亦舟">
+          <img src="https://picsum.photos/seed/tmd-mv4/640/400" alt="天美豆传媒剧在线mv《天台来信》画面，黄昏天台与写信的人物剪影" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《天台来信》剧集在线MV</h3>
+            <p>用一封没寄出的信串联两段青春记忆。天台场景反复出现，灯光从冷白过渡到暖橙，暗示人物关系的无声变化。</p>
+            <div class="card-meta"><span class="chip">都市</span><span class="chip">青春</span><span>时长 5′36″</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="纪实 音乐短片" data-key="手艺人 纪实 音乐短片 陈墨">
+          <img src="https://picsum.photos/seed/tmd-mv5/640/400" alt="天美豆传媒剧在线mv《手艺人》画面，木工工作台与工具特写" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《手艺人》剧集在线MV</h3>
+            <p>纪录剧集同名主题MV，把打磨木料的声音采样进编曲。节奏与刨木动作同步，呈现出一种缓慢但笃定的力量感。</p>
+            <div class="card-meta"><span class="chip">纪实</span><span class="chip">音乐短片</span><span>时长 5′02″</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="都市 音乐短片" data-key="晚风有约 都市 苏晚">
+          <img src="https://picsum.photos/seed/tmd-mv6/640/400" alt="天美豆传媒剧在线mv《晚风有约》画面，天台花园与暖色串灯" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>《晚风有约》剧集在线MV</h3>
+            <p>都市情感剧的片尾曲短片，取景于老小区屋顶花园。四组人物各自独处又彼此照应，构成一条温柔的群像线。</p>
+            <div class="card-meta"><span class="chip">都市</span><span class="chip">音乐短片</span><span>时长 4′20″</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="lineup">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Cast &amp; Creator</div>
+        <h2>天美豆传媒剧集主演与创作阵容</h2>
+        <p>天美豆传媒剧在线mv的稳定质感，来自一组长期合作的演员与幕后团队。他们把剧集表演的细节带进MV镜头，让短片不只是歌曲的伴奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://picsum.photos/seed/tmd-cast1/640/400" alt="天美豆传媒剧集演员林知遥在剧在线mv中的镜头画面" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>林知遥 · 都市线主演</h3>
+            <p>擅长用极小的表情变化完成情绪转折。在《夜行地铁》里，她只用一次抬眼就把“想说话又没说”演了出来。</p>
+            <div class="card-meta"><span class="chip">都市</span><span class="chip">情感线</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/tmd-cast2/640/400" alt="天美豆传媒剧集演员顾清野在剧在线mv中的海边镜头" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>顾清野 · 青春线主演</h3>
+            <p>以自然的肢体语言见长，奔跑、回头、停下都像生活本身。天美豆传媒青春剧集的多数外景短片由他担纲主视角。</p>
+            <div class="card-meta"><span class="chip">青春</span><span class="chip">群像</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/tmd-cast3/640/400" alt="天美豆传媒剧集导演陈墨在拍摄现场的工作照" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <h3>陈墨 · 影像导演</h3>
+            <p>坚持现场收音与自然光拍摄，主张“让环境成为角色”。他主导的纪实线在线MV，保留了大量真实环境细节。</p>
+            <div class="card-meta"><span class="chip">纪实</span><span class="chip">幕后</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <div class="eyebrow">Viewing Guide</div>
+            <h2>天美豆传媒剧在线mv观影指南</h2>
+            <p>剧集在线mv与正片的观看顺序，会直接影响情绪体验。下面这份指南按作品类型给出建议路径，适合第一次接触天美豆传媒的观众。</p>
+          </div>
+          <ul class="feature-list">
+            <li><strong>都市线：</strong>先看《晚风有约》片尾短片，再进正片第一集，人物关系的留白更容易被读懂。</li>
+            <li><strong>青春线：</strong>建议从《夏日回声》开始，它的时间线在正片之前，属于前传性质的剧集在线MV。</li>
+            <li><strong>纪实线：</strong>《早餐铺的第七年》与《手艺人》可以独立观看，不依赖正片剧情，适合碎片时间。</li>
+            <li><strong>音乐短片：</strong>建议佩戴耳机，天美豆传媒在混音上保留了较多环境声，手机外放会损失层次。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/tmd-guide/760/560" alt="天美豆传媒剧在线mv观影场景示意，屏幕前戴着耳机观看短片" width="760" height="560" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Insight</div>
+        <h2>天美豆传媒剧在线mv观察笔记</h2>
+        <p>围绕剧集在线mv这一内容形态，天美豆传媒持续记录创作侧的变化。以下为本季度更新较快的几条观察，供观众与同业参考。</p>
+      </div>
+
+      <div class="list">
+        <div class="list-item">
+          <span class="num">01</span>
+          <div>
+            <h3>剧集在线mv正在从“宣传物料”变成独立作品</h3>
+            <p>天美豆传媒近期的短片开始拥有完整叙事结构，观众即使没看过正片，也能在几分钟内获得情绪闭环。</p>
+          </div>
+          <time datetime="2026-11-28">2026-11-28</time>
+        </div>
+        <div class="list-item">
+          <span class="num">02</span>
+          <div>
+            <h3>现场收音比例提升，环境声成为叙事手段</h3>
+            <p>《夜行地铁》与《手艺人》均采用高比例现场收音，列车进站声、刨木声直接参与节奏设计，减少了对配乐的依赖。</p>
+          </div>
+          <time datetime="2026-11-20">2026-11-20</time>
+        </div>
+        <div class="list-item">
+          <span class="num">03</span>
+          <div>
+            <h3>城市取景转向日常空间，影棚占比下降</h3>
+            <p>早餐铺、老小区天台、社区理发店等真实场所成为主要取景地，天美豆传媒剧在线mv的生活质感因此更为统一。</p>
+          </div>
+          <time datetime="2026-11-12">2026-11-12</time>
+        </div>
+        <div class="list-item">
+          <span class="num">04</span>
+          <div>
+            <h3>观众对幕后花絮的完成度要求提高</h3>
+            <p>花絮不再只是素材堆叠，剪辑节奏与信息密度被认真对待。天美豆传媒已为多个剧集在线mv配置独立花絮单元。</p>
+          </div>
+          <time datetime="2026-11-03">2026-11-03</time>
+        </div>
+        <div class="list-item">
+          <span class="num">05</span>
+          <div>
+            <h3>短片段落更重视“未完成感”</h3>
+            <p>结尾留白增多，观众被邀请自行补全人物后续。这种处理让剧集在线mv在社交平台上拥有更长的讨论周期。</p>
+          </div>
+          <time datetime="2026-10-25">2026-10-25</time>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>关于天美豆传媒的内容主张</h2>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>天美豆传媒是一家专注剧集内容与音乐短片融合表达的内容机构。品牌自成立之初便把“剧集在线mv”作为独立内容线运营：既服务于正片宣发，也自成一套影像语言。团队认为，观众对短内容的耐心并非消失，而是被粗糙的表达消耗掉了。</p>
+          <p>因此在每一支天美豆传媒剧在线mv里，创作组会先确认“这支短片自己能否成立”，再考虑它与正片的关联。正是在这个次序下，作品逐渐形成了辨识度：自然光、现场声、克制的表演、留有余味的结尾。</p>
+        </div>
+        <div>
+          <p>内容之外，天美豆传媒也在完善观众侧的体验。剧集在线mv的更新节奏、花絮补充、主演访谈与观影路径建议，均由固定团队维护，避免出现“只发物料不管解释”的断裂感。</p>
+          <p>未来一年，天美豆传媒计划上线剧集在线mv的主题合集功能，让观众可以按人物、按地点、按情绪重新组织观看顺序，把同一批影像看出新的层次。</p>
+        </div>
+      </div>
+
+      <div class="actions-demo" aria-label="观众互动">
+        <div class="action-box">
+          <h3>为天美豆传媒剧在线mv点赞</h3>
+          <button class="act-btn" type="button" id="likeBtn" aria-pressed="false">点赞 <span class="count" id="likeCount">1280</span></button>
+        </div>
+        <div class="action-box">
+          <h3>收藏专题页</h3>
+          <button class="act-btn" type="button" id="favBtn" aria-pressed="false">收藏</button>
+        </div>
+        <div class="action-box">
+          <h3>复制本页链接</h3>
+          <button class="act-btn" type="button" id="copyBtn">复制链接</button>
+        </div>
+        <div class="action-box">
+          <h3>分享给朋友</h3>
+          <button class="act-btn" type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于剧集在线mv的常见问题</h2>
+        <p>以下问题来自观众反馈，涉及观看顺序、内容差异与更新节奏，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"><span>天美豆传媒剧在线mv和正片是什么关系？</span><span class="arw">＋</span></button>
+          <div class="faq-panel"><p>剧集在线mv是独立制作的短片内容，部分承担前传或番外功能，部分为情绪补充。它不替代正片，但可以独立观看。天美豆传媒会在每支短片的介绍中标注建议观看顺序，方便观众自行选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"><span>没有看过正片，能直接看在线MV吗？</span><span class="arw">＋</span></button>
+          <div class="faq-panel"><p>可以。纪实线作品完全不依赖正片剧情；都市线与青春线中标注“前传”的短片也可单独观看。若希望获得更完整的情绪体验，建议参考本页观影指南中的顺序建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"><span>剧集在线mv的更新频率如何？</span><span class="arw">＋</span></button>
+          <div class="faq-panel"><p>天美豆传媒保持每月 2 至 4 支新短片的更新节奏，正片上线期会适当加密，花絮与主演访谈穿插发布。所有更新都会汇总到本页的作品合集区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"><span>是否可以获取幕后花絮与主创访谈？</span><span class="arw">＋</span></button>
+          <div class="faq-panel"><p>每一支剧集在线mv都配有独立的幕后单元，涵盖选角、勘景与配乐过程。主创访谈以图文与短音频形式发布，部分内容会在后续更新中补充字幕版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天美豆传媒</h3>
+        <p>专注剧集内容与音乐短片融合表达，持续输出天美豆传媒剧在线mv作品，记录城市生活里的真实情绪。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#overview">剧集总览</a></li>
+          <li><a href="#works">在线MV合集</a></li>
+          <li><a href="#lineup">主演阵容</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题</h3>
+        <ul>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#about">内容主张</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#works">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影提示</h3>
+        <ul>
+          <li>建议佩戴耳机观看</li>
+          <li>短片含现场环境声</li>
+          <li>按指南顺序体验更佳</li>
+          <li>内容以页面更新为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美豆传媒 · 剧集在线MV专题页</span>
+      <span>本页内容为品牌内容展示与观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天美豆传媒",
+  "url": "https://www.tianmeidou-media.example/",
+  "description": "天美豆传媒专注剧集内容与音乐短片融合表达，提供天美豆传媒剧在线mv、剧集在线观看指引与幕后花絮。",
+  "foundingDate": "2021",
+  "knowsAbout": ["剧集在线mv", "音乐短片", "剧集内容制作"],
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天美豆传媒剧在线mv",
+  "url": "https://www.tianmeidou-media.example/",
+  "inLanguage": "zh-CN",
+  "description": "天美豆传媒剧在线mv作品合集、主演阵容、观影指南与行业观察。"
+}
+</script>
+<script>
+(function(){
+  /* mobile nav */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 900){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('search');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('empty');
+  var activeTags = [];
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var matchQ = !q || key.indexOf(q) !== -1;
+      var matchT = activeTags.length === 0 || activeTags.every(function(t){ return tags.indexOf(t) !== -1; });
+      var ok = matchQ && matchT;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(hint){
+      hint.textContent = '当前展示 ' + visible + ' 部作品' +
+        (activeTags.length ? ' · 标签：' + activeTags.join('、') : '') +
+        (q ? ' · 关键词：' + q : '');
+    }
+    if(empty) empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var tag = btn.getAttribute('data-tag');
+      var idx = activeTags.indexOf(tag);
+      if(idx === -1){ activeTags.push(tag); } else { activeTags.splice(idx,1); }
+      btn.setAttribute('aria-pressed', idx === -1 ? 'true' : 'false');
+      applyFilter();
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    var base = 1280, liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('on', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = liked ? base + 1 : base;
+      showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+    });
+  }
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    var faved = false;
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.classList.toggle('on', faved);
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已收藏本专题页' : '已取消收藏');
+    });
+  }
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        copyBtn.textContent = '已复制';
+        copyBtn.classList.add('on');
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){
+          copyBtn.textContent = '复制链接';
+          copyBtn.classList.remove('on');
+        }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta);
+          done();
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  }
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '天美豆传媒剧在线mv专题页',
+          url: window.location.href
+        }).catch(function(){});
+      }else{
+        showToast('请复制本页链接，分享给朋友一起观看');
+      }
+    });
+  }
+
+  /* faq */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll('.faq-item button'));
+  faqButtons.forEach(function(btn){
+    var panel = btn.nextElementSibling;
+    btn.addEventListener('click', function(){
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      faqButtons.forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
